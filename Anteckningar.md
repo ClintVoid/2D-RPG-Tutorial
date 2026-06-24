@@ -1,5 +1,7 @@
 # Anteckningar
 
+# Lesson 1
+
 ## Player Scene
 
 Sprite2D
@@ -102,3 +104,27 @@ Whenever you're in idle you should be able to attack, we want the switch to be d
 
 Auto advancement back to idle is fine after attacking. Set sync to 'at end'.
 
+# Lesson 2
+
+## TileMapLayer
+
+1. 2D Scene (Node2D)
+2. Add child node, TileMapLayer
+3. Create new TileSet
+4. Click a single time on "TileSet"
+5. Change size of tile to 64x64, the size of our chosen tile pack
+6. Drag 'assets/environment/tilesheets/Water Background Colour.png' to Tile Sources, click Yes - tile will automatically be defined
+7. We can click or draw to assign tiles, paint bucket tool exists as well
+8. Rename TileMapLayers to keep them apart
+
+## TerrainSet
+
+TerrainSet allows you to more quickly create large areas of tiles with some rules how tiles connect to eachother.
+ 
+1. TileSet options > Terrain Sets > Add Element > Terrain > Add Element > 'Name: Ground'
+
+## Elevated Ground
+
+## Animated Tiles
+
+Let's bring our world to life and add some animated tiles, waves crashing in to the islands
